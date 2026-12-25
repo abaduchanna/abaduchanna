@@ -32,7 +32,7 @@
 | **NetSpeedMeter** | Network speed display embedded in the Windows 10/11 taskbar (TrafficMonitor-style) | [NetSpeedMeter](https://github.com/abaduchanna/NetSpeedMeter) |
 | **GrabStorm** | Free & open multi-segment download accelerator for Windows — 32 parallel connections, browser integration, pause/resume | [3SVerse_GrabStorm](https://github.com/abaduchanna/3SVerse_GrabStorm) |
 | **XVidGrab** | Free & open cross-browser video downloader extension for X (Twitter) — Firefox, Chrome, Edge, Brave & more | [xvidgrab](https://github.com/abaduchanna/xvidgrab) |
-| **Facebook Group Poster / Live Poster** | Scheduled posting + live announcements across Facebook groups | [FB_Live_Group_Poster](https://github.com/abaduchanna/FB_Live_Group_Poster) |
+| **LiveBlabber** | Scheduled posting + live announcements across Facebook groups | [LiveBlabber](https://github.com/abaduchanna/LiveBlabber) |
 | **LinkedIn Poster** | Browser-mode LinkedIn posting automation | [3SVerse_LinkedIn_Poster](https://github.com/abaduchanna/3SVerse_LinkedIn_Poster) |
 | **3SVerse Bridge** | Encrypted operator bridge — desktops, browser extension relay, and automation agents | [3SVerse.com](https://www.3sverse.com) |
 
