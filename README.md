@@ -30,7 +30,7 @@
 | **License Studio** | License / product / pricing management for the 3S Verse store (Lemon Squeezy powered) | [3SVerse.com](https://www.3sverse.com) |
 | **MangoDisk** | Disk cleaner for Android — temp/log/cache sweep, large-file finder (50 MB+), review-then-clean, fully on-device | [MangoDisk](https://github.com/abaduchanna/MangoDisk) |
 | **NetSpeedMeter** | Network speed display embedded in the Windows 10/11 taskbar (TrafficMonitor-style) | [NetSpeedMeter](https://github.com/abaduchanna/NetSpeedMeter) |
-| **BookmarkDownloader** | Download the videos hiding in your browser bookmarks — dedupe, parallel downloads, mp4 up to 720p (Windows, Mac, Linux) | [BookmarkDownloader](https://github.com/abaduchanna/BookmarkDownloader) |
+| **BookmarkBandit** | Download the videos hiding in your browser bookmarks — dedupe, parallel downloads, mp4 up to 720p (Windows, Mac, Linux) | [BookmarkBandit](https://github.com/abaduchanna/BookmarkBandit) |
 | **DashDownload** | Free & open multi-segment download accelerator for Windows — 32 parallel connections, browser integration, pause/resume | [DashDownload](https://github.com/abaduchanna/DashDownload) |
 | **ReelRipper** | Free & open X (Twitter) video downloader — Windows desktop app + cross-browser extension (Firefox, Chrome, Edge, Brave & more) | [ReelRipper](https://github.com/abaduchanna/ReelRipper) |
 | **LiveSharer** | Android assistant that shares your Facebook Live link to the Facebook groups you select | [LiveSharer](https://github.com/abaduchanna/LiveSharer) |
