@@ -26,14 +26,17 @@
 | Product | What it does | Where |
 | --- | --- | --- |
 | **LeadLantern** | Lead scouting for wireless retailers — multi-store sweeps, Excel export, challenge-resume flow | [LeadLantern](https://github.com/abaduchanna/LeadLantern) |
-| **ChuckItOver** | Fast phone ↔ PC file transfer over local Wi-Fi — no cables, no cloud | [ChuckItOver](https://github.com/abaduchanna/ChuckItOver) |
+| **ChuckFiles** | Fast two-way file transfer between phone and computer over your own WiFi router, with an optional Internet lane (Android, iPhone/iPad, Windows, macOS) | [ChuckFiles](https://github.com/abaduchanna/ChuckFiles) |
 | **License Studio** | License / product / pricing management for the 3S Verse store (Lemon Squeezy powered) | [3SVerse.com](https://www.3sverse.com) |
 | **MangoDisk** | Disk cleaner for Android — temp/log/cache sweep, large-file finder (50 MB+), review-then-clean, fully on-device | [MangoDisk](https://github.com/abaduchanna/MangoDisk) |
 | **NetSpeedMeter** | Network speed display embedded in the Windows 10/11 taskbar (TrafficMonitor-style) | [NetSpeedMeter](https://github.com/abaduchanna/NetSpeedMeter) |
-| **BookmarkBandit** | Download the videos hiding in your browser bookmarks — dedupe, parallel downloads, mp4 up to 720p (Windows, Mac, Linux) | [BookmarkBandit](https://github.com/abaduchanna/BookmarkBandit) |
+| **BookmarkDownloader** | Download the videos hiding in your browser bookmarks — dedupe, parallel downloads, mp4 up to 720p (Windows, Mac, Linux) | [BookmarkDownloader](https://github.com/abaduchanna/BookmarkDownloader) |
 | **DashDownload** | Free & open multi-segment download accelerator for Windows — 32 parallel connections, browser integration, pause/resume | [DashDownload](https://github.com/abaduchanna/DashDownload) |
 | **ReelRipper** | Free & open X (Twitter) video downloader — Windows desktop app + cross-browser extension (Firefox, Chrome, Edge, Brave & more) | [ReelRipper](https://github.com/abaduchanna/ReelRipper) |
-| **LiveBlabber** | Scheduled posting + live announcements across Facebook groups | [LiveBlabber](https://github.com/abaduchanna/LiveBlabber) |
+| **LiveSharer** | Android assistant that shares your Facebook Live link to the Facebook groups you select | [LiveSharer](https://github.com/abaduchanna/LiveSharer) |
+| **BuzzPoster** | Five local-first Chrome extensions that prepare and schedule your campaign posts on Facebook groups, Facebook Live, Meta Planner, LinkedIn and YouTube | [BuzzPoster](https://github.com/abaduchanna/BuzzPoster) |
+| **GallaPOS** | Offline-first point of sale for shops in Pakistan — sales, inventory, GST invoices, WhatsApp invoices, multi-till Google Drive sync | [GallaPOS](https://github.com/abaduchanna/GallaPOS) |
+| **TagTickler** | Free open-source toolkit for Etsy sellers — keyword research, tag generator, fee and profit calculator | [TagTickler](https://github.com/abaduchanna/TagTickler) |
 | **PostPourri** | One Windows console that schedules your campaign to LinkedIn, Facebook and Instagram | [PostPourri](https://github.com/abaduchanna/PostPourri) |
 | **3SVerse Bridge** | Encrypted operator bridge — desktops, browser extension relay, and automation agents | [3SVerse.com](https://www.3sverse.com) |
 
